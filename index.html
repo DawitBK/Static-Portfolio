@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dawit BK — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Dawit BK — Frontend & Fullstack Developer"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header / Nav -->
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#" class="brand">Dawit <span>BK</span></a>
+        <button
+          id="themeToggle"
+          class="btn ghost"
+          aria-label="Toggle dark mode"
+        >
+          ☾
+        </button>
+        <button
+          id="menuToggle"
+          class="hamburger"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          ☰
+        </button>
+        <ul id="menu" class="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact" class="btn primary">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero container">
+        <div class="hero__content">
+          <p class="eyebrow">Hello, I’m Dawit</p>
+          <h1>
+            Frontend & Full‑Stack Developer building clean, fast, accessible
+            apps.
+          </h1>
+          <p class="lead">
+            I turn product ideas into delightful web experiences. Focused on
+            React, TypeScript, and performance.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn">Hire Me</a>
+          </div>
+          <ul class="meta">
+            <li>📍 Addis Ababa</li>
+            <li>🕓 UTC+3</li>
+            <li>✉️ <a href="mailto:dawitbk01@gmail.com">hello@dawit.dev</a></li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <img
+            src="https://picsum.photos/600/600?grayscale"
+            alt="Portrait placeholder"
+          />
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section container">
+        <h2>About</h2>
+        <p>
+          I’m a developer with a strong eye for UX and system design. I love
+          shipping products end‑to‑end: from wireframes, to components, to clean
+          APIs. Recently I’ve been building a Library Manager (React + NestJS +
+          PostgreSQL) with JWT auth and rich reporting.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <h3>What I do</h3>
+            <ul>
+              <li>Design-to-code (pixel‑perfect React)</li>
+              <li>Reusable component libraries</li>
+              <li>API integration & state management</li>
+              <li>Performance & a11y audits</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Highlights</h3>
+            <ul>
+              <li>Built CRUD dashboards used by 1k+ users</li>
+              <li>Cut LCP by 45% on a client site</li>
+              <li>Set up CI/CD & app observability</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Toolbox</h3>
+            <p>
+              React, TypeScript, Vite, Axios, Tailwind, Node/NestJS, PostgreSQL,
+              Docker
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section container">
+        <h2>Skills</h2>
+        <div class="tags">
+          <span class="tag">React</span><span class="tag">TypeScript</span
+          ><span class="tag">Vite</span> <span class="tag">Tailwind</span
+          ><span class="tag">Node.js</span><span class="tag">NestJS</span>
+          <span class="tag">PostgreSQL</span><span class="tag">JWT</span
+          ><span class="tag">REST</span> <span class="tag">Accessibility</span
+          ><span class="tag">Testing</span><span class="tag">CI/CD</span>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="project">
+            <img
+              src="https://picsum.photos/seed/lib/800/500"
+              alt="Library Manager preview"
+            />
+            <div class="project__body">
+              <h3>Library Manager</h3>
+              <p>
+                React + NestJS app with JWT auth, staff/members, borrow/return,
+                and reports.
+              </p>
+              <div class="project__actions">
+                <a class="btn" href="#" aria-disabled="true">Live</a>
+                <a
+                  class="btn ghost"
+                  href="https://github.com/yourname/library-manager"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <img
+              src="https://picsum.photos/seed/ana/800/500"
+              alt="Analytics dashboard preview"
+            />
+            <div class="project__body">
+              <h3>Analytics Dashboard</h3>
+              <p>
+                Composable chart components, server‑side pagination, and role
+                based access.
+              </p>
+              <div class="project__actions">
+                <a class="btn" href="#" aria-disabled="true">Live</a>
+                <a
+                  class="btn ghost"
+                  href="https://github.com/yourname/analytics"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Code</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <img
+              src="https://picsum.photos/seed/ux/800/500"
+              alt="UX micro‑interactions preview"
+            />
+            <div class="project__body">
+              <h3>UI Kit & Micro‑interactions</h3>
+              <p>Accessible components, keyboard nav, and motion guidelines.</p>
+              <div class="project__actions">
+                <a class="btn" href="#" aria-disabled="true">Live</a>
+                <a
+                  class="btn ghost"
+                  href="https://github.com/yourname/ui-kit"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Code</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section container">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="tl-card">
+              <h3>Frontend Dev — Freelance</h3>
+              <time>2023 — Present</time>
+              <p>
+                Delivered React SPAs, dashboards, and UI libraries for SMEs and
+                startups.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="tl-card">
+              <h3>EE & Computer Engineering — AAiT</h3>
+              <time>2019 — 2023</time>
+              <p>BSc with projects in embedded systems and web applications.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section container">
+        <h2>Contact</h2>
+        <p>Want to collaborate? Send a message:</p>
+        <form id="contactForm" class="form" netlify>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" required placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="you@example.com"
+            />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Tell me about your project"
+            ></textarea>
+          </div>
+          <button class="btn primary" type="submit">Send</button>
+          <p
+            id="formStatus"
+            class="status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Dawit BK. All rights reserved.</p>
+        <ul class="social">
+          <li>
+            <a
+              href="https://github.com/yourname"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/yourname"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+          </li>
+          <li><a href="mailto:hello@dawit.dev">Email</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
